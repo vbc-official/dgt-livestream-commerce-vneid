@@ -1,0 +1,17 @@
+{
+  "name": "dgt-livestream-commerce-vneid",
+  "displayName": "Xây dựng Quy chế Livestream bán hàng và định danh VNeID từ 2027",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dgt-livestream-commerce-vneid",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xây dựng Quy chế Livestream bán hàng và định danh VNeID từ 2027 - Quy chế quản lý hoạt động bán hàng qua livestream | AI Skill Luật Số & Dữ liệu",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill dgt-livestream-commerce-vneid cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho dgt-livestream-commerce-vneid"
+  ]
+}
